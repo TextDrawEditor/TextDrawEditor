@@ -1,0 +1,187 @@
+TEXTDRAW EDITOR
+              OFFICIAL APPLICATION CREDITS
+============================================================
+
+                 WELCOME TO TEXTDRAW EDITOR
+
+Terima kasih telah menggunakan Textdraw Editor!
+
+Textdraw Editor merupakan sebuah aplikasi yang
+dikembangkan dengan tujuan untuk membantu dan
+mempermudah siapa saja dalam membuat, mengedit,
+serta mengembangkan Textdraw dengan lebih mudah,
+praktis, dan efisien.
+
+Aplikasi ini dirancang khusus untuk orang-orang yang
+ingin membuat Textdraw tanpa harus mengalami
+kesulitan dalam proses pembuatannya.
+
+Kami berharap aplikasi ini dapat menjadi salah satu
+alat yang bermanfaat bagi para developer, creator,
+serta komunitas SA-MP yang membutuhkan kemudahan
+dalam proses pembuatan Textdraw.
+
+------------------------------------------------------------
+                     APPLICATION INFO
+------------------------------------------------------------
+
+Application Name  : Textdraw Editor
+Application Type  : Textdraw Development Tool
+Developer Name   : Dembuzy
+Credit Name      : Akmal  Defuu  Crochles  ReTp
+
+Development Date : Thursday, November 19, 2026
+
+Application Size : 2+ MB
+Application Data : 4-5 MB
+
+------------------------------------------------------------
+                  REASON FOR DEVELOPMENT
+------------------------------------------------------------
+
+Mengapa Textdraw Editor dibuat?
+
+Aplikasi ini dibuat berdasarkan sebuah tujuan
+sederhana, yaitu untuk MEMUDAHKAN ORANG-ORANG
+YANG INGIN MEMBUAT TEXTDRAW DENGAN MUDAH.
+
+Kami memahami bahwa proses pembuatan Textdraw
+terkadang membutuhkan waktu, ketelitian, dan
+pemahaman terhadap berbagai kode serta pengaturan.
+
+Oleh karena itu, Textdraw Editor hadir sebagai
+solusi untuk membantu menyederhanakan proses
+tersebut.
+
+Dengan adanya aplikasi ini, diharapkan pengguna
+dapat lebih mudah berkreasi, mengembangkan ide,
+dan menghasilkan Textdraw sesuai dengan keinginan
+mereka.
+
+Kami percaya bahwa setiap orang memiliki kreativitas
+masing-masing. Textdraw Editor dibuat untuk membantu
+mewujudkan kreativitas tersebut menjadi sesuatu
+yang lebih nyata.
+
+------------------------------------------------------------
+                    DEVELOPMENT TEAM
+------------------------------------------------------------
+
+[ MAIN DEVELOPER ]
+
+Dembuzy
+Sebagai nama utama pengembang aplikasi Textdraw Editor.
+
+[ CONTRIBUTORS ]
+
+Akmal
+Berkontribusi dalam proses pembuatan logo aplikasi.
+
+Defuu
+Berkontribusi dalam proses pembuatan loading screen dan intro screen.
+
+Crochles
+Berkontribusi dalam proses pengembangan aplikasi.
+
+ReTp
+Berkontribusi dalam proses pengembangan aplikasi.
+
+------------------------------------------------------------
+                 ARTIFICIAL INTELLIGENCE
+------------------------------------------------------------
+
+Kami juga mengucapkan terima kasih kepada teknologi
+Artificial Intelligence yang telah membantu 
+proses pengembangan aplikasi ini.
+
+Special Thanks To:
+
+- Claude AI*
+- Replit AI*
+- Groq AI*
+
+Teknologi tersebut menjadi bagian dari dukungan
+dalam proses pengembangan, pencarian ide, pemecahan
+masalah, serta penyempurnaan berbagai bagian aplikasi.
+
+* AI-Assisted Development.
+
+------------------------------------------------------------
+                    SPECIAL THANKS
+------------------------------------------------------------
+
+Terima kasih kepada seluruh pihak yang telah
+memberikan dukungan, ide, inspirasi, dan kontribusi
+dalam proses pengembangan Textdraw Editor.
+
+Terima kasih juga kepada para pengguna yang telah
+memilih dan menggunakan aplikasi ini.
+
+Tanpa adanya kreativitas, ide, dan semangat untuk
+terus berkembang, aplikasi ini mungkin tidak akan
+menjadi seperti sekarang.
+
+------------------------------------------------------------
+                  OUR DEVELOPMENT GOALS
+------------------------------------------------------------
+
+Tujuan kami bukan sekadar membuat sebuah aplikasi,
+melainkan menghadirkan alat yang benar-benar
+bermanfaat bagi penggunanya.
+
+Kami berharap Textdraw Editor dapat terus berkembang
+menjadi aplikasi yang lebih baik, lebih stabil,
+lebih ringan, dan tentunya lebih mudah digunakan.
+
+Kami juga menyadari bahwa aplikasi ini mungkin masih
+memiliki kekurangan.
+
+Oleh karena itu, setiap masukan, kritik, dan saran
+merupakan sesuatu yang sangat berarti bagi proses
+pengembangan selanjutnya.
+
+Kami akan terus berusaha meningkatkan kualitas
+aplikasi agar dapat memberikan pengalaman yang
+lebih baik kepada seluruh pengguna.
+
+------------------------------------------------------------
+                       DISCLAIMER
+------------------------------------------------------------
+
+Textdraw Editor dikembangkan sebagai aplikasi
+pendukung untuk mempermudah proses pembuatan
+dan pengeditan Textdraw.
+
+Seluruh nama, merek, maupun teknologi pihak ketiga
+yang disebutkan dalam bagian kredit tetap menjadi
+milik masing-masing pemiliknya.
+
+Penyebutan nama pihak ketiga dalam kredit ini
+merupakan bentuk apresiasi atas kontribusi atau
+dukungan teknologi dalam proses pengembangan.
+
+------------------------------------------------------------
+                     FINAL MESSAGE
+------------------------------------------------------------
+
+                 THANK YOU FOR USING
+                    TEXTDRAW EDITOR
+
+          CREATE YOUR IDEAS. BUILD YOUR STYLE.
+               MAKE TEXTDRAW EASIER.
+
+Kami berharap aplikasi ini dapat membantu lebih
+banyak orang dalam menciptakan Textdraw yang
+kreatif, menarik, dan sesuai dengan imajinasi mereka.
+
+Teruslah berkarya, teruslah belajar, dan jangan
+pernah berhenti mengembangkan kreativitas.
+
+Dari kami, untuk seluruh pengguna Textdraw Editor.
+
+                    MADE WITH EFFORT
+                    DEVELOPED BY DEMBUZY
+
+============================================================
+                 © 2026 DEMBUZY PROJECT
+                  ALL RIGHTS RESERVED
