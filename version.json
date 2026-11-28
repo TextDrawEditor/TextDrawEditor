@@ -1,0 +1,18 @@
+{
+  "appName": "Textdraw Editor",
+  "packageName": "tde.textdraweditor.dembuzycplus",
+  "versionName": "2.0",
+  "versionCode": 2,
+  "releaseDate": "2026-11-28",
+  "minAndroid": "5.0",
+  "apkFile": "TextdrawEditor.apk",
+  "apkUrl": "https://github.com/TextDrawEditor/TextDrawEditor/raw/main/TextdrawEditor.apk",
+  "texturePackUrl": "https://github.com/TextDrawEditor/TextDrawEditor/raw/main/data/TEXTURE_TE.zip",
+  "changelog": [
+    "Fitur baru + Gambar: ubah foto menjadi pixel LD_SPAC:white",
+    "Detail Rendah, Sedang, Tinggi, Ultra, dan Custom max index",
+    "Hapus background foto",
+    "Kalibrasi ukuran dan lebar huruf preview",
+    "Perbaikan proyek tertimpa dan perbaikan crash saat dibuka"
+  ]
+}
